@@ -1,6 +1,8 @@
 Welcome to the side_projects wiki!
 
-Here is a list of visualization resources:
+Theoretically, I'll be using this to reference later to learn and share. My version of Mozilla Firefox's Pocket.
+
+## Visualization Resources
 
   - [Dark Horse Table Layout](https://www.darkhorseanalytics.com/blog/clear-off-the-table) example of an excel table being cleaned up before your eyes. 
   - [Dr. Polo's .ppt On guidlines](https://poloclub.github.io/cse6242-2019spring-campus/slides/CSE6242-510-VisFix.pdf)
