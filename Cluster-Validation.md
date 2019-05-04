@@ -14,3 +14,4 @@ There are three main approaches to validating clusters for an unsupervised clust
 
 ### Density Based Clustering:
   - [Density-Based Clustering Validation](http://www.dbs.ifi.lmu.de/~zimek/publications/SDM2014/DBCV.pdf)
+  - [Tuning DBSCAN](https://www.datanovia.com/en/lessons/dbscan-density-based-clustering-essentials/#method-for-determining-the-optimal-eps-value)
